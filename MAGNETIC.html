@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAGNETIC</title>
+    <style>
+        body{
+            text-align: center;
+            font-family: Arial,sans-serif;
+            background: linear-gradient(135deg,#0f0f0f, #1a1a1a);
+            color: white;
+        }
+        .logo{
+           font-size: 47px;
+           font-weight: 900;
+           letter-spacing: 12px;
+           display: inline-block;
+           border: solid gray 4px;
+           padding: 13px 25px;
+           border-radius: 25px;
+           box-shadow: 0 10px 15px rgb(195, 200, 193);
+           transition: size 0.3s ease;
+        }
+        .logo:hover{
+            transform: scale(1.02);
+        }
+        .subtitle{
+            font-size: 30px;
+            margin-bottom: 60px;
+            margin-top: 80px;
+            letter-spacing: 2px;
+        }
+        .join{
+            display: flex;
+            letter-spacing: 3px;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+        .join::before,
+        .join::after{
+            content:"";
+            flex: 1;
+            margin: 0 20px;
+            background: white;
+            height: 2px;
+        }
+        .form input[type="email"] {
+            width: 250px;
+            padding:15px 20px ;
+            border-radius: 18px;
+            margin: 20px;
+            margin-bottom: 45px;
+            border: solid 2px gray;
+            background: rgb(51, 50, 50);
+            text-align: center;
+            text-transform: capitalize; 
+            letter-spacing: 0.5px;
+            font-weight: 900;
+        }
+        .form input[type = "email"]::placeholder{
+            color: #bbb
+        }
+       .form input[type="submit"]{
+        border-radius: 17px;
+        font-size: 16px;
+        padding: 14px 30px;  
+        font-weight: bold;
+        color: azure;
+        background: linear-gradient(135deg, #f7f4f422, #f8f4f408 );
+        border: 2px solid gray;
+        cursor: pointer;
+        transition:all 0.3s ease;
+       }
+       .form input[type="submit"]:hover{
+        transform: scale(1.02);
+        background: white;
+        color: #0f0f0f;
+        box-shadow: 0 5px 15px whitesmoke;
+       }  
+        .footer{
+            margin-top: 60px;
+            font-size: 16px;
+            color: #888;
+            letter-spacing: 1px;
+            opacity: 0.6;
+
+        }
+    </style>
+</head>
+<body>
+    <h1 class="logo">MAGNETIC</h1>
+    <P class="subtitle">Ads that work.</P>
+
+    <div class="join">
+        <p><strong>Join Our Beta List</strong></p>
+    </div>
+    <div class="form">
+        <form>
+            <input type="email" placeholder="Your Email Address">
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+    <div class="footer">
+        <p>&copy; 2024 Magnetic Inc. All rights reserved</p>
+    </div>
+</body>
+</html>

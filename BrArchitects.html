@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">  
+  <title>BR Architects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+</head>
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  transition: size 0.3s ease;
+}
+
+a:hover {
+   transform: scale(1.5);
+   color: #fcfafa;
+   background-color: #007bff;
+   border: none;
+
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.navbar {
+  background: #ffffff;
+  border-bottom: 0.063rem solid #ddd;
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 75rem;
+  margin: auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  transition: size 0.3s ease;
+  display: inline-block;
+  border: solid white 0.125rem;
+  border-radius: 1.563rem;
+  color: #222;
+}
+
+.logo:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 22px;
+}
+
+.nav-links a {
+  margin-left: 1.25rem;
+  font-weight: bold;
+  padding: 0.5rem 0.75rem;
+  border-radius: 1.563rem;
+}
+
+.nav-links a:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.header {
+  margin-top: 4rem;
+  position: relative;
+  max-height: 50rem;
+}
+
+.header img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.header-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  text-align: center;
+}
+
+.header-text h1 {
+  color: white;
+  font-size: 3rem;
+}
+
+.br {
+  background: black;
+  padding: 0.5rem 1rem;
+  opacity: 0.8;
+}
+
+.architects {
+  color: lightgray;
+}
+
+.section {
+  padding: 3.75rem 1.25rem;
+  max-width: 75rem;
+  margin: auto;
+}
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1.125rem;
+  color: gray;
+}
+
+.light {
+  background-color: #f4f4f4;
+}
+
+.center-text {
+  text-align: center;
+  max-width: 50rem;
+  margin: auto;
+  font-size: 1.125rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15.625rem, 1fr));
+  gap: 1.875rem;
+  margin-top: 2.5rem;
+}
+
+.card {
+  background: white;
+  border: 0.063rem solid #ddd;
+  padding: 0.625rem;
+  border-radius: 0.625rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.04);
+  box-shadow: 3px 3px 3px rgb(59, 59, 59);
+} 
+
+.about {
+  padding: 3.75rem 1.25rem;
+  max-width: 75rem;
+  margin: auto;
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 0.125rem solid #ccc;  
+}
+
+.about p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.team-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 2.5rem;
+  gap: 1.25rem;
+}
+
+.team-member {
+  flex: 1 1 23%;
+  background-color: #fff;
+  border: 0.063rem solid #ccc;
+  text-align: center;
+  padding-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.625rem;
+  transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+  transform: scale(1.03);
+  box-shadow: 2px 2px rgb(50, 49, 49);
+}
+
+.team-member img {
+  border-top-left-radius: 0.625rem;
+  border-top-right-radius: 0.625rem;
+}
+
+.team-member h3 {
+  margin: 1rem 0 0.313rem;
+}
+
+.team-member .position { 
+  color: gray;
+  font-size: 0.875rem;
+  margin-bottom: 0.625rem;
+}
+
+.team-member p {
+  padding: 0 0.625rem;
+  font-size: 0.875rem;
+  flex-grow: 1;
+}
+
+.team-member .contact {
+  background-color: #007bff;
+  border: none;
+  padding: 0.625rem 0;
+  width: 90%;
+  margin: 0.625rem auto 0;
+  cursor: pointer;
+  font-size: 0.938rem;
+  color: white;
+  border-radius: 0.313rem;
+  transition: 0.3s; 
+}
+
+.team-member .contact:hover {
+  background-color: #f4f5f7;
+  transform: scale(1.02);
+  color: #0f0f0f;
+  box-shadow: 0 5px 15px rgb(99, 100, 98);
+}
+
+.contact-form {
+  max-width: 37.5rem;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 0.063rem solid #ccc;
+  font-size: 1rem;
+  border-radius: 0.313rem;
+}
+
+.line {
+  padding-bottom: 0.188rem; 
+  height: 0.031rem;
+  color: #ccc;
+} 
+
+.contact-form button {
+  background: #000;
+  color: white;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.313rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 5px 15px rgb(99, 100, 98);
+}
+
+.contact-form button:hover {
+  background: #e8e2e2;
+  color: #000;
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgb(69, 69, 69);
+}
+
+.location {
+  width: 100%;
+  margin-top: 2.5rem;
+  border-top: 0.125rem solid #eee;
+}
+
+.footer {
+  background: #24262b;
+  color: rgb(218, 209, 209);
+  text-align: left;
+  padding: 0.313rem;
+  margin-top: 1.25rem;
+  margin-left: 0%;
+  transition: all 0.3s ease;
+}
+
+.footer :hover {
+  transform: scale(1.01);
+  text-transform: capitalize;
+}
+
+ul {
+  list-style: none;
+  text-align: left;
+}
+
+.footer h4 {
+  font-size: 1.125rem;
+  text-transform: capitalize;
+  margin-bottom: 0.438rem;
+  font-weight: 500;
+}
+
+html {
+  scroll-behavior: smooth;
+}/* */
+
+</style>
+<body>
+ 
+<div class="navbar">
+  <div class="container">
+    <a href="home" class="logo"><b>BR</b> Architects</a>
+    <div class="nav-links">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</div>
+
+<header class="header" id="home">
+  <img src="C:\Users\Het\Desktop\web1\architect.jpg" alt="Architecture">
+  <div class="header-text">  
+    <h1><span class="br">BR</span> <span class="architects">Architects</span></h1>
+  </div> 
+</header>
+
+<section class="section" id="projects">  
+  <h2>Projects</h2>
+  <p class="section-subtitle">Our recent work</p>
+  <div class="grid">
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/house5.jpg" alt="Project 1">
+      <h3>Modern Home</h3>
+      <p>Sleek and modern design.</p>
+    </div>
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/house2.jpg" alt="Project 2">
+      <h3>Lake House</h3>
+      <p>Serene natural space.</p>
+    </div>
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/house3.jpg" alt="Project 3">
+      <h3>City Building</h3>
+      <p>Urban architecture style.</p>
+    </div>
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/house4.jpg" alt="Project 4">
+      <h3>Minimalist Style</h3>
+      <p>Clean and simple layout.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About</h2>
+  <div class="team-info"> 
+    <div class="team-member">
+      <img src="C:\Users\Het\Desktop\index3\team2.jpg" alt="John Doe">
+      <h3>John Doe</h3> 
+      <p class="position">CEO & Founder</p>
+      <button class="contact">Contact</button>
+    </div>
+
+    <div class="team-member">
+      <img src="C:\Users\Het\Desktop\index3\team1.jpg">
+      <h3>Jane Doe</h3>
+      <p class="position">Architect</p>
+      <button class="contact">Contact</button>
+    </div>
+
+    <div class="team-member">
+      <img src="C:\Users\Het\Desktop\index3\team3.jpg">
+      <h3>Mike Ross</h3>
+      <p class="position">Architect</p>
+      <button class="contact">Contact</button>
+    </div>
+
+    <div class="team-member">
+      <img src="C:\Users\Het\Desktop\index3\team4.jpg">
+      <h3>Dan Star</h3>
+      <p class="position">Architect</p>
+      <button class="contact">Contact</button>
+    </div>
+  </div>
+</section> 
+
+<section class="section" id="contact">
+  <h2>Contact</h2>
+  <hr class="line" id="line">
+  <p class="section-subtitle">Let's get in touch</p>
+  <form class="contact-form" action="#" method="post">
+    <input type="text" placeholder="Name" required>
+    <input type="email" placeholder="Email" required>
+    <input type="text" placeholder="Subject" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+<div class="location">
+<img src="C:\Users\Het\Desktop\index3\map.jpg" alt="map"></div>
+<footer class="footer">
+  <h4>Company</h4>
+  <ul> 
+    <li><a href="#"></a>about us</li>
+    <li><a href="#"></a> oue services</li>
+    <li><a href="#"></a>privacy policy</li>
+  </ul>
+  <p>&copy;het patel</p>
+</footer>
+</body>
+</html>

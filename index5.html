@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .cointainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+    .box{
+        
+        background-color: orangered;
+        color: white;
+        font-size: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 10px;
+        border: none;
+        border-radius: 20px;
+        width: fit-content;
+        box-shadow: 0px 5px 8px black;
+        transition: 1s ease;
+    }
+    .box:hover{
+        transform: scale(2);
+        background-color: azure;
+        color: orangered; 
+        font-size: larger;
+        box-shadow: 0px 5px 8px red;
+    }
+    @keyframes bounceIn{
+        0%{
+            transform: scale(0.1);
+        }
+        60%{
+            transform: scale(1.2);
+        }
+        100%{
+            transform: scale(1);
+        }
+    }
+    .bounce-in{
+        animation-duration: 3s;
+        animation-name: bounceIn;
+    }
+</style>
+<body>
+    <div class="cointainer">
+       <div class="box bounce-in">bounce-in</div>
+    </div>
+</body>
+</html>
